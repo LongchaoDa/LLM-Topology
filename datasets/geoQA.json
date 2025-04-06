@@ -1,0 +1,1561 @@
+{
+    "climate": {
+      "1": {
+        "Question": "If a region experiences high temperatures and heavy rainfall year-round, what type of climate does it have?",
+        "Answer": "Tropical"
+      },
+      "2": {
+        "Question": "If an area has cold winters and warm summers, what kind of climate might it be?",
+        "Answer": "Temperate"
+      },
+      "3": {
+        "Question": "If you move towards the poles, how does the climate generally change?",
+        "Answer": "It becomes colder"
+      },
+      "4": {
+        "Question": "If a place receives less than 250 mm of precipitation annually, what climate does it likely have?",
+        "Answer": "Arid"
+      },
+      "5": {
+        "Question": "If ocean currents warm a coastal area, what aspect of the region is being affected?",
+        "Answer": "Climate"
+      },
+      "6": {
+        "Question": "If you are studying long-term patterns of temperature and precipitation, what are you examining?",
+        "Answer": "Climate"
+      },
+      "7": {
+        "Question": "If the climate of a region is classified as 'Mediterranean', what are its typical characteristics?",
+        "Answer": "Wet winters and dry summers"
+      },
+      "8": {
+        "Question": "If a city's weather over 30 years shows increasing average temperatures, what is this an example of?",
+        "Answer": "Climate Change"
+      },
+      "9": {
+        "Question": "If you are at a high altitude, how does this generally affect climate?",
+        "Answer": "Colder temperatures"
+      },
+      "10": {
+        "Question": "If an area is influenced by monsoons, what major aspect of the environment is affected?",
+        "Answer": "Climate"
+      },
+      "11": {
+        "Question": "If you move from a coastal area to an inland area, how might the climate change?",
+        "Answer": "More extreme temperatures"
+      },
+      "12": {
+        "Question": "If a region has permafrost, what type of climate does it have?",
+        "Answer": "Polar"
+      },
+      "13": {
+        "Question": "If deforestation occurs in a tropical rainforest, how might this impact the local climate?",
+        "Answer": "Reduced rainfall"
+      },
+      "14": {
+        "Question": "If a place experiences four distinct seasons, what climate zone is it in?",
+        "Answer": "Temperate"
+      },
+      "15": {
+        "Question": "If you study the Köppen classification system, what are you analyzing?",
+        "Answer": "Climate Types"
+      },
+      "16": {
+        "Question": "If the climate of a region is characterized by very low temperatures and little precipitation, what is it called?",
+        "Answer": "Tundra"
+      },
+      "17": {
+        "Question": "If global temperatures are rising due to increased greenhouse gases, what is this phenomenon?",
+        "Answer": "Global Warming"
+      },
+      "18": {
+        "Question": "If an area transitions from semi-arid to arid conditions, what process is occurring?",
+        "Answer": "Desertification"
+      },
+      "19": {
+        "Question": "If you want to predict weather patterns over a long period, which data would you examine?",
+        "Answer": "Climate Data"
+      },
+      "20": {
+        "Question": "If mountain ranges affect the amount of rainfall an area receives, what is this effect called?",
+        "Answer": "Rain Shadow Effect"
+      }
+    },
+    "biome": {
+      "1": {
+        "Question": "If a region is characterized by coniferous forests and cold temperatures, what biome is it?",
+        "Answer": "Taiga"
+      },
+      "2": {
+        "Question": "If an area has very low precipitation and sparse vegetation, what biome is it likely to be?",
+        "Answer": "Desert"
+      },
+      "3": {
+        "Question": "If you are in a grassland with scattered trees in Africa, what biome are you in?",
+        "Answer": "Savanna"
+      },
+      "4": {
+        "Question": "If a biome is known for its high biodiversity and heavy rainfall, what is it?",
+        "Answer": "Rainforest"
+      },
+      "5": {
+        "Question": "If you are in a biome with permafrost and low-growing vegetation, where are you?",
+        "Answer": "Tundra"
+      },
+      "6": {
+        "Question": "If a region has deciduous trees that lose leaves annually, what biome is it?",
+        "Answer": "Temperate Forest"
+      },
+      "7": {
+        "Question": "If you are studying large ecosystems defined by climate and dominant vegetation, what are these called?",
+        "Answer": "Biomes"
+      },
+      "8": {
+        "Question": "If a biome is dominated by grasses and has few trees, what is it called?",
+        "Answer": "Grassland"
+      },
+      "9": {
+        "Question": "If you are in a biome with high rainfall and moderate temperatures along coasts, what biome is this?",
+        "Answer": "Temperate Rainforest"
+      },
+      "10": {
+        "Question": "If an aquatic biome is characterized by saltwater and coral reefs, what is it?",
+        "Answer": "Marine Biome"
+      },
+      "11": {
+        "Question": "If you find cacti and succulents adapted to dry conditions, which biome are you in?",
+        "Answer": "Desert"
+      },
+      "12": {
+        "Question": "If a biome experiences seasonal fires and has shrubs and small trees, what is it called?",
+        "Answer": "Chaparral"
+      },
+      "13": {
+        "Question": "If the dominant vegetation is mosses, lichens, and low shrubs, which biome is this?",
+        "Answer": "Tundra"
+      },
+      "14": {
+        "Question": "If you are studying the largest biome on Earth, covering oceans, what is it?",
+        "Answer": "Marine Biome"
+      },
+      "15": {
+        "Question": "If deforestation occurs in a tropical biome, which biome is being affected?",
+        "Answer": "Rainforest"
+      },
+      "16": {
+        "Question": "If you are in an area with hot summers, cold winters, and enough rainfall for grasses but not trees, what biome is this?",
+        "Answer": "Prairie"
+      },
+      "17": {
+        "Question": "If an area is transitioning from forest to grassland due to climate change, what biome shift is occurring?",
+        "Answer": "Forest to Savanna"
+      },
+      "18": {
+        "Question": "If you are studying the biome that is the Earth's most productive and diverse, what is it?",
+        "Answer": "Rainforest"
+      },
+      "19": {
+        "Question": "If a biome is located near the equator and has consistently high temperatures, what is it likely to be?",
+        "Answer": "Tropical Rainforest"
+      },
+      "20": {
+        "Question": "If you are in a biome where the dominant plant life is conifers like pine and spruce, what is it?",
+        "Answer": "Taiga"
+      }
+    },
+    "tectonic plates": {
+      "1": {
+        "Question": "If two tectonic plates move away from each other, what boundary is this?",
+        "Answer": "Divergent Boundary"
+      },
+      "2": {
+        "Question": "If an oceanic plate is forced under a continental plate, what process is occurring?",
+        "Answer": "Subduction"
+      },
+      "3": {
+        "Question": "If you are studying the Earth's lithosphere broken into large pieces, what are these pieces called?",
+        "Answer": "Tectonic Plates"
+      },
+      "4": {
+        "Question": "If two plates slide past each other horizontally, what type of boundary is this?",
+        "Answer": "Transform Boundary"
+      },
+      "5": {
+        "Question": "If the movement of tectonic plates causes vibrations in the Earth, what natural event might occur?",
+        "Answer": "Earthquake"
+      },
+      "6": {
+        "Question": "If mountains are formed by the collision of two continental plates, what process is this?",
+        "Answer": "Orogeny"
+      },
+      "7": {
+        "Question": "If magma rises to the Earth's surface at a plate boundary, forming new crust, what is this process?",
+        "Answer": "Seafloor Spreading"
+      },
+      "8": {
+        "Question": "If you are located along the Pacific Ring of Fire, what tectonic activity is common?",
+        "Answer": "Volcanic Eruptions"
+      },
+      "9": {
+        "Question": "If tectonic plates move over a hot spot, what geological feature can form?",
+        "Answer": "Volcanoes"
+      },
+      "10": {
+        "Question": "If you are studying the boundary where the Nazca Plate meets the South American Plate, what type of boundary is it?",
+        "Answer": "Convergent Boundary"
+      },
+      "11": {
+        "Question": "If the San Andreas Fault is an example, what type of plate boundary is it?",
+        "Answer": "Transform Boundary"
+      },
+      "12": {
+        "Question": "If the Earth's plates are driven by convection currents in which layer?",
+        "Answer": "Mantle"
+      },
+      "13": {
+        "Question": "If you find a mid-ocean ridge, what type of plate boundary is associated with it?",
+        "Answer": "Divergent Boundary"
+      },
+      "14": {
+        "Question": "If tectonic plates are constantly moving, what theory explains this movement?",
+        "Answer": "Plate Tectonics Theory"
+      },
+      "15": {
+        "Question": "If a tectonic plate is composed of both continental and oceanic crust, what is it called?",
+        "Answer": "Composite Plate"
+      },
+      "16": {
+        "Question": "If volcanic island arcs form, what type of plate convergence is occurring?",
+        "Answer": "Oceanic-Oceanic Convergence"
+      },
+      "17": {
+        "Question": "If you are at a place where an oceanic plate subducts under a continental plate, what geological feature often forms?",
+        "Answer": "Trench"
+      },
+      "18": {
+        "Question": "If plates move over Earth's surface, what layer do they move on top of?",
+        "Answer": "Asthenosphere"
+      },
+      "19": {
+        "Question": "If continents were once joined together in a supercontinent, what was it called?",
+        "Answer": "Pangaea"
+      },
+      "20": {
+        "Question": "If tectonic plate movement causes continents to drift apart, what is this process known as?",
+        "Answer": "Continental Drift"
+      }
+    },
+    "continental drift": {
+        "1": {
+          "Question": "If continents move over geological time, what theory explains this movement?",
+          "Answer": "Continental Drift"
+        },
+        "2": {
+          "Question": "If similar fossils are found on different continents, what does this support?",
+          "Answer": "Continental Drift Theory"
+        },
+        "3": {
+          "Question": "If continents fit together like puzzle pieces, what hypothesis does this suggest?",
+          "Answer": "Continental Drift"
+        },
+        "4": {
+          "Question": "If the supercontinent that existed 250 million years ago broke apart, what was it called?",
+          "Answer": "Pangaea"
+        },
+        "5": {
+          "Question": "If Alfred Wegener proposed a theory about moving continents, what is this theory?",
+          "Answer": "Continental Drift"
+        },
+        "6": {
+          "Question": "If geological formations match across continents, what does this indicate?",
+          "Answer": "Continental Drift"
+        },
+        "7": {
+          "Question": "If plant fossils are found in Antarctica, what geological theory does this support?",
+          "Answer": "Continental Drift"
+        },
+        "8": {
+          "Question": "If continents are moving due to tectonic plate motion, what is this process called?",
+          "Answer": "Continental Drift"
+        },
+        "9": {
+          "Question": "If continents were once connected and have since separated, what phenomenon explains this?",
+          "Answer": "Continental Drift"
+        },
+        "10": {
+          "Question": "If you observe matching mountain ranges on different continents, what theory does this support?",
+          "Answer": "Continental Drift"
+        },
+        "11": {
+          "Question": "If coal deposits are found in cold regions, what past geological condition does this suggest?",
+          "Answer": "Continents were once located in warmer climates"
+        },
+        "12": {
+          "Question": "If the continents are moving at a few centimeters per year, what is this movement called?",
+          "Answer": "Continental Drift"
+        },
+        "13": {
+          "Question": "If evidence of glaciation is found in tropical continents, what theory explains this?",
+          "Answer": "Continental Drift"
+        },
+        "14": {
+          "Question": "If fossils of the same species are found on continents now separated by oceans, what does this support?",
+          "Answer": "Continental Drift"
+        },
+        "15": {
+          "Question": "If magnetic minerals in rocks show past positions of the magnetic poles, what does this help explain?",
+          "Answer": "Continental Drift"
+        },
+        "16": {
+          "Question": "If sea-floor spreading helps explain how continents move, what larger theory does this support?",
+          "Answer": "Plate Tectonics"
+        },
+        "17": {
+          "Question": "If continents have moved over time from pole to equator, what process is responsible?",
+          "Answer": "Continental Drift"
+        },
+        "18": {
+          "Question": "If the distribution of earthquakes aligns with plate boundaries, what does this evidence support?",
+          "Answer": "Continental Drift"
+        },
+        "19": {
+          "Question": "If the Atlantic Ocean is widening over time, what geological process explains this?",
+          "Answer": "Continental Drift"
+        },
+        "20": {
+          "Question": "If the concept of moving continents was first ridiculed, whose theory was it?",
+          "Answer": "Alfred Wegener's Continental Drift Theory"
+        }
+      },
+      "altitude": {
+        "1": {
+          "Question": "If you climb a mountain, which environmental factor decreases with elevation?",
+          "Answer": "Air Pressure"
+        },
+        "2": {
+          "Question": "If temperature generally decreases as you go higher above sea level, what is this due to?",
+          "Answer": "Altitude"
+        },
+        "3": {
+          "Question": "If boiling point of water decreases, what might be increasing?",
+          "Answer": "Altitude"
+        },
+        "4": {
+          "Question": "If you experience altitude sickness, where are you likely?",
+          "Answer": "High Altitude"
+        },
+        "5": {
+          "Question": "If vegetation zones change on a mountain slope, what factor is influencing this?",
+          "Answer": "Altitude"
+        },
+        "6": {
+          "Question": "If aircraft fly at high elevations, what term describes their vertical position?",
+          "Answer": "Altitude"
+        },
+        "7": {
+          "Question": "If you need to adjust a recipe for baking at high elevations, what is affecting it?",
+          "Answer": "Altitude"
+        },
+        "8": {
+          "Question": "If a location is 2,000 meters above sea level, what is this measurement called?",
+          "Answer": "Altitude"
+        },
+        "9": {
+          "Question": "If you are measuring the height of an object above Earth's surface, what are you determining?",
+          "Answer": "Altitude"
+        },
+        "10": {
+          "Question": "If athletes train in mountainous areas to increase red blood cell count, what are they utilizing?",
+          "Answer": "High Altitude"
+        },
+        "11": {
+          "Question": "If the air becomes thinner as you ascend, what is decreasing?",
+          "Answer": "Atmospheric Pressure"
+        },
+        "12": {
+          "Question": "If certain plants can only grow at low elevations, what limits their distribution?",
+          "Answer": "Altitude"
+        },
+        "13": {
+          "Question": "If you ascend 1,000 meters and the temperature drops by approximately 6.5°C, what is this rate called?",
+          "Answer": "Environmental Lapse Rate"
+        },
+        "14": {
+          "Question": "If pilots refer to the altitude above mean sea level, what instrument do they use?",
+          "Answer": "Altimeter"
+        },
+        "15": {
+          "Question": "If you are measuring altitude using air pressure differences, what principle are you using?",
+          "Answer": "Barometric Altitude Measurement"
+        },
+        "16": {
+          "Question": "If mountaineers use supplemental oxygen, what challenge are they addressing?",
+          "Answer": "Low Oxygen Levels at High Altitude"
+        },
+        "17": {
+          "Question": "If you experience shortness of breath at high elevations, what is the cause?",
+          "Answer": "Lower Oxygen Pressure due to Altitude"
+        },
+        "18": {
+          "Question": "If satellites orbit Earth far above the atmosphere, what is their position relative to Earth's surface?",
+          "Answer": "High Altitude"
+        },
+        "19": {
+          "Question": "If certain insects cannot survive at higher elevations, what environmental factor limits them?",
+          "Answer": "Altitude"
+        },
+        "20": {
+          "Question": "If weather patterns are affected by mountainous regions, what factor plays a significant role?",
+          "Answer": "Altitude"
+        }
+      },
+      "sea level": {
+        "1": {
+          "Question": "If polar ice caps melt, what global measurement is expected to rise?",
+          "Answer": "Sea Level"
+        },
+        "2": {
+          "Question": "If a city is at zero meters elevation, what is it at?",
+          "Answer": "Sea Level"
+        },
+        "3": {
+          "Question": "If coastal areas are flooding more frequently, what environmental factor might be changing?",
+          "Answer": "Rising Sea Level"
+        },
+        "4": {
+          "Question": "If you are measuring elevation relative to the average level of the ocean's surface, what is this reference point?",
+          "Answer": "Mean Sea Level"
+        },
+        "5": {
+          "Question": "If land is sinking due to groundwater extraction, what relative change occurs?",
+          "Answer": "Sea Level Rise"
+        },
+        "6": {
+          "Question": "If global temperatures increase, causing thermal expansion of seawater, what is the consequence?",
+          "Answer": "Sea Level Rise"
+        },
+        "7": {
+          "Question": "If engineers design structures to withstand storm surges, what variable are they considering?",
+          "Answer": "Sea Level"
+        },
+        "8": {
+          "Question": "If historical sea levels are studied using geological records, what is this field called?",
+          "Answer": "Paleosea Level Studies"
+        },
+        "9": {
+          "Question": "If islands are at risk of disappearing due to climate change, what is the main threat?",
+          "Answer": "Rising Sea Levels"
+        },
+        "10": {
+          "Question": "If tidal gauges show a consistent increase over decades, what trend is being observed?",
+          "Answer": "Sea Level Rise"
+        },
+        "11": {
+          "Question": "If you adjust GPS elevation data for local sea level changes, what are you correcting for?",
+          "Answer": "Sea Level Variations"
+        },
+        "12": {
+          "Question": "If the gravitational pull of the Moon affects ocean levels, what phenomenon does this cause?",
+          "Answer": "Tides"
+        },
+        "13": {
+          "Question": "If you are studying the long-term average of sea surface height, what are you examining?",
+          "Answer": "Mean Sea Level"
+        },
+        "14": {
+          "Question": "If low-lying coastal ecosystems are flooded, what is one possible environmental impact?",
+          "Answer": "Loss of Habitat due to Sea Level Rise"
+        },
+        "15": {
+          "Question": "If sea levels drop due to large-scale glaciation, what is this decrease called?",
+          "Answer": "Eustatic Sea Level Fall"
+        },
+        "16": {
+          "Question": "If atmospheric pressure decreases, causing sea levels to rise locally, what is this effect called?",
+          "Answer": "Inverted Barometer Effect"
+        },
+        "17": {
+          "Question": "If you are measuring the height of a mountain from base to peak, what baseline do you often use?",
+          "Answer": "Sea Level"
+        },
+        "18": {
+          "Question": "If engineers need to protect a city from flooding, what structure might they build?",
+          "Answer": "Sea Wall"
+        },
+        "19": {
+          "Question": "If a tsunami occurs, what sudden change happens to the ocean's surface?",
+          "Answer": "Rapid Sea Level Rise"
+        },
+        "20": {
+          "Question": "If you need to account for sea level when designing marine navigation systems, what are you considering?",
+          "Answer": "Tidal Variations and Mean Sea Level"
+        }
+      },
+      "desertification": {
+        "1": {
+          "Question": "If fertile land becomes desert due to drought and deforestation, what is this process called?",
+          "Answer": "Desertification"
+        },
+        "2": {
+          "Question": "If overgrazing removes vegetation cover, leading to soil erosion, what environmental issue arises?",
+          "Answer": "Desertification"
+        },
+        "3": {
+          "Question": "If desert areas are expanding into arable lands, what is this phenomenon?",
+          "Answer": "Desertification"
+        },
+        "4": {
+          "Question": "If sustainable land management practices are ignored, what risk increases?",
+          "Answer": "Desertification"
+        },
+        "5": {
+          "Question": "If climate change leads to prolonged droughts, what environmental process might accelerate?",
+          "Answer": "Desertification"
+        },
+        "6": {
+          "Question": "If planting trees can help prevent the spread of deserts, what is this strategy called?",
+          "Answer": "Afforestation"
+        },
+        "7": {
+          "Question": "If soil loses its nutrients and cannot support vegetation, what degradation is occurring?",
+          "Answer": "Desertification"
+        },
+        "8": {
+          "Question": "If the Sahel region is suffering from land degradation, what is the main issue?",
+          "Answer": "Desertification"
+        },
+        "9": {
+          "Question": "If excessive irrigation leads to salinization of soil, what can this contribute to?",
+          "Answer": "Desertification"
+        },
+        "10": {
+          "Question": "If wind erosion removes topsoil, leaving barren land, what process is taking place?",
+          "Answer": "Desertification"
+        },
+        "11": {
+          "Question": "If communities migrate due to loss of arable land, what is a likely cause?",
+          "Answer": "Desertification"
+        },
+        "12": {
+          "Question": "If you implement terracing and contour plowing, what environmental problem are you addressing?",
+          "Answer": "Preventing Desertification"
+        },
+        "13": {
+          "Question": "If livestock numbers exceed the carrying capacity of the land, what degradation can occur?",
+          "Answer": "Desertification"
+        },
+        "14": {
+          "Question": "If the United Nations has a convention to combat a certain land degradation, what is it?",
+          "Answer": "Desertification"
+        },
+        "15": {
+          "Question": "If human activities and climatic variations cause arid lands to degrade, what is this called?",
+          "Answer": "Desertification"
+        },
+        "16": {
+          "Question": "If sand dunes encroach on farmland, what environmental issue is happening?",
+          "Answer": "Desertification"
+        },
+        "17": {
+          "Question": "If reforestation projects aim to halt the spread of deserts, what are they combating?",
+          "Answer": "Desertification"
+        },
+        "18": {
+          "Question": "If soil moisture decreases significantly, leading to loss of vegetation, what process is this?",
+          "Answer": "Desertification"
+        },
+        "19": {
+          "Question": "If unsustainable farming practices lead to land degradation, what can this result in?",
+          "Answer": "Desertification"
+        },
+        "20": {
+          "Question": "If policies are implemented to manage water resources efficiently, what environmental issue are they addressing?",
+          "Answer": "Desertification"
+        }
+      },
+      "urbanization": {
+        "1": {
+          "Question": "If people move from rural areas to cities, what process is occurring?",
+          "Answer": "Urbanization"
+        },
+        "2": {
+          "Question": "If the percentage of a country's population living in cities increases, what is this trend?",
+          "Answer": "Urbanization"
+        },
+        "3": {
+          "Question": "If urban areas expand into surrounding regions, what is this expansion called?",
+          "Answer": "Urban Sprawl"
+        },
+        "4": {
+          "Question": "If there is increased demand for housing and infrastructure in cities, what is a likely cause?",
+          "Answer": "Urbanization"
+        },
+        "5": {
+          "Question": "If rural areas experience population decline, what process might be influencing this?",
+          "Answer": "Urbanization"
+        },
+        "6": {
+          "Question": "If megacities develop with populations over 10 million, what phenomenon is this?",
+          "Answer": "Urbanization"
+        },
+        "7": {
+          "Question": "If the urban heat island effect intensifies, what is contributing to this?",
+          "Answer": "Urbanization"
+        },
+        "8": {
+          "Question": "If transportation systems become more congested in cities, what underlying process is occurring?",
+          "Answer": "Urbanization"
+        },
+        "9": {
+          "Question": "If there is increased pressure on urban services like water and waste management, what is causing this?",
+          "Answer": "Urbanization"
+        },
+        "10": {
+          "Question": "If economic opportunities attract people to cities, what is this movement called?",
+          "Answer": "Urbanization"
+        },
+        "11": {
+          "Question": "If informal settlements or slums expand in cities, what urban process is linked?",
+          "Answer": "Rapid Urbanization"
+        },
+        "12": {
+          "Question": "If urban planning is essential to manage growth, what process necessitates this?",
+          "Answer": "Urbanization"
+        },
+        "13": {
+          "Question": "If agricultural land is converted into residential areas, what is this an example of?",
+          "Answer": "Urbanization"
+        },
+        "14": {
+          "Question": "If air pollution levels rise in cities, what ongoing process might be contributing?",
+          "Answer": "Urbanization"
+        },
+        "15": {
+          "Question": "If cultural diversity increases in urban areas, what demographic trend is occurring?",
+          "Answer": "Urbanization"
+        },
+        "16": {
+          "Question": "If cities expand vertically with skyscrapers, what is driving this architectural trend?",
+          "Answer": "Urbanization"
+        },
+        "17": {
+          "Question": "If governments focus on developing smart cities, what larger trend are they responding to?",
+          "Answer": "Urbanization"
+        },
+        "18": {
+          "Question": "If public transportation systems are expanded, what urban challenge is being addressed?",
+          "Answer": "Urbanization"
+        },
+        "19": {
+          "Question": "If there is a need for sustainable development in cities, what is the underlying cause?",
+          "Answer": "Urbanization"
+        },
+        "20": {
+          "Question": "If the proportion of urban dwellers exceeds rural dwellers globally, what process has occurred?",
+          "Answer": "Urbanization"
+        }
+      },
+      "demography": {
+        "1": {
+          "Question": "If you study the statistical characteristics of human populations, what is this field?",
+          "Answer": "Demography"
+        },
+        "2": {
+          "Question": "If birth rates and death rates are analyzed, what discipline is this?",
+          "Answer": "Demography"
+        },
+        "3": {
+          "Question": "If a population pyramid displays age and sex distribution, what field uses this tool?",
+          "Answer": "Demography"
+        },
+        "4": {
+          "Question": "If demographers study migration patterns, what are they analyzing?",
+          "Answer": "Population Movement"
+        },
+        "5": {
+          "Question": "If fertility rates decline in a country, what demographic trend is this?",
+          "Answer": "Population Aging"
+        },
+        "6": {
+          "Question": "If life expectancy increases, what aspect of the population is changing?",
+          "Answer": "Demographic Structure"
+        },
+        "7": {
+          "Question": "If you calculate the population density of a region, what field are you practicing?",
+          "Answer": "Demography"
+        },
+        "8": {
+          "Question": "If policies are implemented based on population forecasts, what field informs these policies?",
+          "Answer": "Demography"
+        },
+        "9": {
+          "Question": "If the demographic transition model explains changes in birth and death rates, what does it describe?",
+          "Answer": "Population Development Stages"
+        },
+        "10": {
+          "Question": "If census data is collected every ten years, what field utilizes this data?",
+          "Answer": "Demography"
+        },
+        "11": {
+          "Question": "If an area has a high dependency ratio, what does this indicate about its population?",
+          "Answer": "Many Non-Working Age People"
+        },
+        "12": {
+          "Question": "If urban populations grow faster than rural ones, what demographic trend is this?",
+          "Answer": "Urbanization"
+        },
+        "13": {
+          "Question": "If demographers analyze sex ratios at birth, what are they studying?",
+          "Answer": "Gender Distribution"
+        },
+        "14": {
+          "Question": "If mortality rates decline due to medical advances, what demographic effect occurs?",
+          "Answer": "Population Growth"
+        },
+        "15": {
+          "Question": "If a country's population is shrinking, what might be higher than the birth rate?",
+          "Answer": "Death Rate"
+        },
+        "16": {
+          "Question": "If migration increases the population of a region, what demographic component is affected?",
+          "Answer": "Population Size"
+        },
+        "17": {
+          "Question": "If the total fertility rate is below replacement level, what is the long-term demographic implication?",
+          "Answer": "Population Decline"
+        },
+        "18": {
+          "Question": "If age-specific mortality rates are calculated, what field is this part of?",
+          "Answer": "Demography"
+        },
+        "19": {
+          "Question": "If population policies aim to influence family size, what field informs these policies?",
+          "Answer": "Demography"
+        },
+        "20": {
+          "Question": "If demographers study the effect of population on economic development, what aspect are they examining?",
+          "Answer": "Population Economics"
+        }
+      },
+      "population density": {
+        "1": {
+          "Question": "If an area has a high number of people per square kilometer, what is this measuring?",
+          "Answer": "Population Density"
+        },
+        "2": {
+          "Question": "If you divide total population by land area, what statistic do you get?",
+          "Answer": "Population Density"
+        },
+        "3": {
+          "Question": "If urban areas generally have higher values than rural areas, what is being compared?",
+          "Answer": "Population Density"
+        },
+        "4": {
+          "Question": "If overpopulation leads to resource strain, what demographic factor is high?",
+          "Answer": "Population Density"
+        },
+        "5": {
+          "Question": "If sparsely populated areas have few people spread over large areas, what is low?",
+          "Answer": "Population Density"
+        },
+        "6": {
+          "Question": "If policymakers need to plan for infrastructure, what population metric is crucial?",
+          "Answer": "Population Density"
+        },
+        "7": {
+          "Question": "If population density affects disease transmission rates, what field studies this?",
+          "Answer": "Epidemiology"
+        },
+        "8": {
+          "Question": "If high population density leads to increased housing prices, what economic principle is at play?",
+          "Answer": "Supply and Demand"
+        },
+        "9": {
+          "Question": "If you are mapping the distribution of people across a country, what are you illustrating?",
+          "Answer": "Population Density"
+        },
+        "10": {
+          "Question": "If population density is extremely high in a city-state like Singapore, what does this indicate?",
+          "Answer": "Intensive Urbanization"
+        },
+        "11": {
+          "Question": "If a region's resources are insufficient for its population, what issue may arise?",
+          "Answer": "Overpopulation"
+        },
+        "12": {
+          "Question": "If areas with low population density have challenges providing services, what is a potential reason?",
+          "Answer": "Dispersed Population"
+        },
+        "13": {
+          "Question": "If you need to calculate how crowded a city is, what statistic would you use?",
+          "Answer": "Population Density"
+        },
+        "14": {
+          "Question": "If environmental impact assessments consider the number of people in an area, what demographic factor is relevant?",
+          "Answer": "Population Density"
+        },
+        "15": {
+          "Question": "If high population density leads to competition for jobs, what social issue can this cause?",
+          "Answer": "Unemployment"
+        },
+        "16": {
+          "Question": "If regions with high population densities are more affected by pandemics, what is the contributing factor?",
+          "Answer": "Close Proximity of People"
+        },
+        "17": {
+          "Question": "If you analyze how population density affects transportation needs, what field are you working in?",
+          "Answer": "Urban Planning"
+        },
+        "18": {
+          "Question": "If low population density areas have abundant natural resources per capita, what advantage is this?",
+          "Answer": "Resource Availability"
+        },
+        "19": {
+          "Question": "If governments impose policies to control population growth in dense areas, what are they addressing?",
+          "Answer": "High Population Density"
+        },
+        "20": {
+          "Question": "If migration increases in areas with lower population density, what demographic trend is occurring?",
+          "Answer": "Population Redistribution"
+        }
+      },
+      "ocean currents": {
+        "1": {
+          "Question": "If warm water moves from the equator toward the poles, what is transporting it?",
+          "Answer": "Ocean Currents"
+        },
+        "2": {
+          "Question": "If the Gulf Stream influences the climate of Western Europe, what is it?",
+          "Answer": "An Ocean Current"
+        },
+        "3": {
+          "Question": "If ocean currents are driven by wind patterns and the Earth's rotation, what effect is involved?",
+          "Answer": "Coriolis Effect"
+        },
+        "4": {
+          "Question": "If nutrient-rich deep waters rise to the surface, what oceanographic process is this?",
+          "Answer": "Upwelling"
+        },
+        "5": {
+          "Question": "If ocean currents affect global climate, what large-scale system are they part of?",
+          "Answer": "Thermohaline Circulation"
+        },
+        "6": {
+          "Question": "If El Niño alters weather patterns, what is changing in the Pacific Ocean?",
+          "Answer": "Ocean Currents"
+        },
+        "7": {
+          "Question": "If plastic debris accumulates in the North Pacific Gyre, what is responsible for its movement?",
+          "Answer": "Ocean Currents"
+        },
+        "8": {
+          "Question": "If ocean currents redistribute heat around the planet, what do they influence?",
+          "Answer": "Climate"
+        },
+        "9": {
+          "Question": "If sailors use knowledge of ocean currents for navigation, what are they utilizing?",
+          "Answer": "Prevailing Ocean Currents"
+        },
+        "10": {
+          "Question": "If cold currents flow along the west coasts of continents, what effect might they have?",
+          "Answer": "Cooling Coastal Climates"
+        },
+        "11": {
+          "Question": "If ocean currents are affected by differences in water density, what factors contribute?",
+          "Answer": "Temperature and Salinity"
+        },
+        "12": {
+          "Question": "If marine life congregates in areas with strong currents, what might be abundant there?",
+          "Answer": "Nutrients"
+        },
+        "13": {
+          "Question": "If the Antarctic Circumpolar Current flows around Antarctica, what is unique about it?",
+          "Answer": "It's the Strongest Ocean Current"
+        },
+        "14": {
+          "Question": "If changes in ocean currents can lead to significant climate shifts, what is this an example of?",
+          "Answer": "Climate Variability"
+        },
+        "15": {
+          "Question": "If oceanographers study the movement of water masses, what are they analyzing?",
+          "Answer": "Ocean Currents"
+        },
+        "16": {
+          "Question": "If the Coriolis effect causes currents to deflect to the right in the Northern Hemisphere, what causes this?",
+          "Answer": "Earth's Rotation"
+        },
+        "17": {
+          "Question": "If monsoon winds affect ocean currents in the Indian Ocean, what seasonal phenomenon is this?",
+          "Answer": "Monsoon-Driven Currents"
+        },
+        "18": {
+          "Question": "If floating objects drift along predictable paths in the ocean, what carries them?",
+          "Answer": "Ocean Currents"
+        },
+        "19": {
+          "Question": "If the Humboldt Current brings cold water to Peru's coast, what impact does it have?",
+          "Answer": "Rich Fisheries"
+        },
+        "20": {
+          "Question": "If global warming alters the temperature and salinity of oceans, what system could be disrupted?",
+          "Answer": "Ocean Currents"
+        }
+      },
+      "river basin": {
+        "1": {
+          "Question": "If all the water in an area drains into a main river, what is this entire area called?",
+          "Answer": "River Basin"
+        },
+        "2": {
+          "Question": "If pollution occurs upstream and affects communities downstream, which geographic area does this involve?",
+          "Answer": "River Basin"
+        },
+        "3": {
+          "Question": "If deforestation increases runoff into a river system, what larger area is impacted?",
+          "Answer": "River Basin"
+        },
+        "4": {
+          "Question": "If you need to manage water resources effectively, which entire area should you consider?",
+          "Answer": "River Basin"
+        },
+        "5": {
+          "Question": "If multiple tributaries contribute to a river's flow, they are all part of what?",
+          "Answer": "River Basin"
+        },
+        "6": {
+          "Question": "If a flood affects several towns along a river, which shared area are they in?",
+          "Answer": "River Basin"
+        },
+        "7": {
+          "Question": "If rainfall in one area ends up in a specific river, which area does this define?",
+          "Answer": "River Basin"
+        },
+        "8": {
+          "Question": "If you're analyzing sediment deposition in a river's delta, which upstream area influences this?",
+          "Answer": "River Basin"
+        },
+        "9": {
+          "Question": "If conserving fish populations requires upstream habitat protection, which area must be managed?",
+          "Answer": "River Basin"
+        },
+        "10": {
+          "Question": "If climate change alters precipitation patterns, which hydrological area's dynamics are affected?",
+          "Answer": "River Basin"
+        },
+        "11": {
+          "Question": "If agriculture in one region leads to nutrient runoff into rivers, impacting water quality downstream, what is the affected area?",
+          "Answer": "River Basin"
+        },
+        "12": {
+          "Question": "If you need to reduce flood risks by enhancing wetlands, in which area should this be implemented?",
+          "Answer": "River Basin"
+        },
+        "13": {
+          "Question": "If hydroelectric dams alter water flow, which broader ecological area is impacted?",
+          "Answer": "River Basin"
+        },
+        "14": {
+          "Question": "If a river basin crosses international borders, what type of management becomes necessary?",
+          "Answer": "Transboundary Cooperation"
+        },
+        "15": {
+          "Question": "If heavy rainfall leads to river overflow, which geographical area accumulates this excess water?",
+          "Answer": "River Basin"
+        },
+        "16": {
+          "Question": "If upstream deforestation increases erosion, which downstream area suffers from increased sedimentation?",
+          "Answer": "River Basin"
+        },
+        "17": {
+          "Question": "If you want to predict flooding events, monitoring precipitation over which area is essential?",
+          "Answer": "River Basin"
+        },
+        "18": {
+          "Question": "If industries discharge waste into tributaries, which larger water system is at risk?",
+          "Answer": "River Basin"
+        },
+        "19": {
+          "Question": "If fish migration patterns are disrupted, protection of which entire area is necessary?",
+          "Answer": "River Basin"
+        },
+        "20": {
+          "Question": "If local water management plans fail to consider upstream activities, which essential area are they neglecting?",
+          "Answer": "River Basin"
+        }
+      },
+      "watershed": {
+        "1": {
+          "Question": "If all precipitation drains to a common outlet like a river or lake, what is this drainage area called?",
+          "Answer": "Watershed"
+        },
+        "2": {
+          "Question": "If you pour water at a ridge and it flows into two different rivers, what does this ridge represent?",
+          "Answer": "Watershed Divide"
+        },
+        "3": {
+          "Question": "If pollutants enter a stream and affect downstream water quality, within what area is this occurring?",
+          "Answer": "Same Watershed"
+        },
+        "4": {
+          "Question": "If managing flood risks requires actions in both urban and rural areas, which area are you focusing on?",
+          "Answer": "Watershed"
+        },
+        "5": {
+          "Question": "If you are implementing land-use policies to improve water quality, what geographic unit are you targeting?",
+          "Answer": "Watershed"
+        },
+        "6": {
+          "Question": "If two adjacent watersheds are separated by a ridge, what is this high ground called?",
+          "Answer": "Watershed Divide"
+        },
+        "7": {
+          "Question": "If the health of a lake depends on upstream activities, what area encompasses these activities?",
+          "Answer": "Watershed"
+        },
+        "8": {
+          "Question": "If heavy rainfall leads to flooding in low-lying areas, which hydrological area is overwhelmed?",
+          "Answer": "Watershed"
+        },
+        "9": {
+          "Question": "If groundwater recharge is affected by impermeable surfaces, which area's hydrology is altered?",
+          "Answer": "Watershed"
+        },
+        "10": {
+          "Question": "If preserving forests can regulate stream flow, which larger area benefits from this?",
+          "Answer": "Watershed"
+        },
+        "11": {
+          "Question": "If urban development increases runoff, leading to erosion, which area experiences this impact?",
+          "Answer": "Watershed"
+        },
+        "12": {
+          "Question": "If a conservationist wants to protect a species that relies on stream habitats, managing which area is crucial?",
+          "Answer": "Watershed"
+        },
+        "13": {
+          "Question": "If agriculture contributes to nutrient loading in rivers, which area should mitigation efforts focus on?",
+          "Answer": "Watershed"
+        },
+        "14": {
+          "Question": "If you are mapping the flow of water from small streams to a major river, what are you delineating?",
+          "Answer": "Watershed"
+        },
+        "15": {
+          "Question": "If erosion control measures are needed to prevent sedimentation in reservoirs, where should they be applied?",
+          "Answer": "Throughout the Watershed"
+        },
+        "16": {
+          "Question": "If deforestation on hillsides increases landslide risks, which area is directly affected?",
+          "Answer": "Watershed"
+        },
+        "17": {
+          "Question": "If watershed management is essential for sustainable water supply, which stakeholders should be involved?",
+          "Answer": "All within the Watershed"
+        },
+        "18": {
+          "Question": "If climate adaptation strategies are being developed for water resources, which area's characteristics must be considered?",
+          "Answer": "Watershed"
+        },
+        "19": {
+          "Question": "If a pollutant is found in a river, tracing it back to its source involves studying which area?",
+          "Answer": "Watershed"
+        },
+        "20": {
+          "Question": "If a community wants to improve its resilience to flooding, which area should their initiatives encompass?",
+          "Answer": "Watershed"
+        }
+      },
+      "mountain range": {
+        "1": {
+          "Question": "If you travel along a series of connected mountains formed by tectonic activity, what are you traversing?",
+          "Answer": "Mountain Range"
+        },
+        "2": {
+          "Question": "If two continental plates collide, leading to the uplift of land, what large landform results?",
+          "Answer": "Mountain Range"
+        },
+        "3": {
+          "Question": "If climate varies significantly from the base to the peak of a mountain, what phenomenon does this illustrate?",
+          "Answer": "Altitudinal Zonation"
+        },
+        "4": {
+          "Question": "If a mountain range acts as a barrier to moisture-laden winds, causing arid conditions on one side, what effect is this?",
+          "Answer": "Rain Shadow Effect"
+        },
+        "5": {
+          "Question": "If the Andes Mountains are located along the western edge of South America, what are they an example of?",
+          "Answer": "Mountain Range"
+        },
+        "6": {
+          "Question": "If biodiversity hotspots are often found in mountainous regions, what geographical feature contributes to this diversity?",
+          "Answer": "Mountain Range"
+        },
+        "7": {
+          "Question": "If a mountain range forms due to volcanic activity at a convergent boundary, what process is responsible?",
+          "Answer": "Subduction"
+        },
+        "8": {
+          "Question": "If you notice that rivers originate from high elevations, which geographical feature are they likely starting from?",
+          "Answer": "Mountain Range"
+        },
+        "9": {
+          "Question": "If the Appalachian Mountains are older and more eroded than the Rockies, what does this tell us about their geological history?",
+          "Answer": "They are an Older Mountain Range"
+        },
+        "10": {
+          "Question": "If mountain ranges influence weather patterns over large areas, what role do they play in climatology?",
+          "Answer": "Climate Modifiers"
+        },
+        "11": {
+          "Question": "If you observe terraced farming on steep slopes, which geographical feature is being adapted for agriculture?",
+          "Answer": "Mountain Range"
+        },
+        "12": {
+          "Question": "If certain species are found only in isolated mountain regions, what term describes these species?",
+          "Answer": "Endemic Species"
+        },
+        "13": {
+          "Question": "If you experience thinner air and lower oxygen levels, which geographical feature might you be ascending?",
+          "Answer": "Mountain Range"
+        },
+        "14": {
+          "Question": "If orogeny refers to mountain-building processes, what landforms result from orogenic events?",
+          "Answer": "Mountain Ranges"
+        },
+        "15": {
+          "Question": "If the presence of a mountain range leads to the formation of deserts on its leeward side, what is this process called?",
+          "Answer": "Rain Shadow Effect"
+        },
+        "16": {
+          "Question": "If the Alps are known for their rugged peaks and glaciated landscapes, what type of geographical feature are they?",
+          "Answer": "Mountain Range"
+        },
+        "17": {
+          "Question": "If cultural diversity is high in mountainous regions due to isolated communities, what physical barrier contributes to this?",
+          "Answer": "Mountain Range"
+        },
+        "18": {
+          "Question": "If you are studying plate tectonics to understand how certain landforms were created, which landforms might these be?",
+          "Answer": "Mountain Ranges"
+        },
+        "19": {
+          "Question": "If mountain ranges can affect the migration patterns of animals, what role do they play in ecology?",
+          "Answer": "Natural Barriers"
+        },
+        "20": {
+          "Question": "If erosion wears down mountains over time, changing their height and shape, what geological process is this?",
+          "Answer": "Weathering and Erosion"
+        }
+      },
+      "volcano": {
+        "1": {
+          "Question": "If molten rock erupts through the Earth's crust, what geological feature is formed?",
+          "Answer": "Volcano"
+        },
+        "2": {
+          "Question": "If the movement of tectonic plates leads to magma reaching the surface, what natural phenomenon occurs?",
+          "Answer": "Volcanic Eruption"
+        },
+        "3": {
+          "Question": "If a volcano hasn't erupted in over 10,000 years and is not expected to erupt again, how is it classified?",
+          "Answer": "Extinct Volcano"
+        },
+        "4": {
+          "Question": "If the Hawaiian Islands were formed over a hot spot, what type of volcanoes are they?",
+          "Answer": "Shield Volcanoes"
+        },
+        "5": {
+          "Question": "If volcanic ash can affect global temperatures by blocking sunlight, what phenomenon does this illustrate?",
+          "Answer": "Volcanic Cooling Effect"
+        },
+        "6": {
+          "Question": "If pyroclastic flows are a hazard during an eruption, what are these composed of?",
+          "Answer": "Hot Gas and Volcanic Materials"
+        },
+        "7": {
+          "Question": "If people live near volcanoes due to fertile soils, what natural process enriches the soil?",
+          "Answer": "Deposition of Volcanic Ash"
+        },
+        "8": {
+          "Question": "If monitoring seismic activity helps predict eruptions, what underlying movements are being detected?",
+          "Answer": "Magma Movement"
+        },
+        "9": {
+          "Question": "If a volcano forms at a divergent plate boundary under the ocean, what feature might result?",
+          "Answer": "Mid-Ocean Ridge"
+        },
+        "10": {
+          "Question": "If volcanic gases include water vapor, carbon dioxide, and sulfur dioxide, which gas contributes to acid rain?",
+          "Answer": "Sulfur Dioxide"
+        },
+        "11": {
+          "Question": "If the eruption of Mount St. Helens caused significant landscape changes, what type of volcano is it?",
+          "Answer": "Composite Volcano"
+        },
+        "12": {
+          "Question": "If magma is viscous and traps gases, leading to explosive eruptions, what type of lava is this?",
+          "Answer": "Felsic Lava"
+        },
+        "13": {
+          "Question": "If an eruption creates a large depression by emptying the magma chamber, what is this feature called?",
+          "Answer": "Caldera"
+        },
+        "14": {
+          "Question": "If volcanic activity occurs away from plate boundaries, such as in Yellowstone, what geological feature explains this?",
+          "Answer": "Hot Spot"
+        },
+        "15": {
+          "Question": "If lahars pose a risk to communities, what are lahars?",
+          "Answer": "Volcanic Mudflows"
+        },
+        "16": {
+          "Question": "If a volcano emits lava with low silica content, resulting in gentle slopes, what type of volcano is this?",
+          "Answer": "Shield Volcano"
+        },
+        "17": {
+          "Question": "If volcanic islands form in an arc shape, what tectonic setting is responsible?",
+          "Answer": "Subduction Zones"
+        },
+        "18": {
+          "Question": "If volcanic ash can impact air travel, what property of the ash causes this issue?",
+          "Answer": "Fine Particles that Damage Aircraft Engines"
+        },
+        "19": {
+          "Question": "If studying igneous rocks provides information about past volcanic activity, what are you analyzing?",
+          "Answer": "Solidified Magma or Lava"
+        },
+        "20": {
+          "Question": "If a volcano poses a significant risk to nearby populations, what type of natural hazard is it considered?",
+          "Answer": "Volcanic Hazard"
+        }
+    },
+    "earthquake": {
+        "1": {
+          "Question": "If energy is released due to sudden movement along faults within the Earth's crust, causing ground shaking, what event occurs?",
+          "Answer": "Earthquake"
+        },
+        "2": {
+          "Question": "If seismic waves are recorded by a network of seismographs, which method is used to pinpoint the origin of the disturbance?",
+          "Answer": "Triangulation to Find the Epicenter"
+        },
+        "3": {
+          "Question": "If an area lies along the Ring of Fire and experiences frequent tremors, what tectonic feature is responsible?",
+          "Answer": "Convergent Plate Boundaries"
+        },
+        "4": {
+          "Question": "If the buildup and release of stress along a fault line follow a cyclical pattern, what theory explains this behavior?",
+          "Answer": "Elastic Rebound Theory"
+        },
+        "5": {
+          "Question": "If a sudden displacement of the ocean floor occurs, triggering massive sea waves, what secondary disaster might ensue?",
+          "Answer": "Tsunami"
+        },
+        "6": {
+          "Question": "If you want to assess the potential ground shaking intensity in a region, which seismic hazard map would you consult?",
+          "Answer": "Seismic Risk or Zoning Map"
+        },
+        "7": {
+          "Question": "If deep-focus earthquakes occur at depths greater than 300 km, they are typically associated with what tectonic process?",
+          "Answer": "Subduction Zones"
+        },
+        "8": {
+          "Question": "If an earthquake's magnitude is underestimated due to saturation of the Richter scale at high values, which scale provides a more accurate measurement?",
+          "Answer": "Moment Magnitude Scale"
+        },
+        "9": {
+          "Question": "If soil loses strength and stiffness in response to an applied stress, often during earthquakes, what geotechnical phenomenon is this?",
+          "Answer": "Soil Liquefaction"
+        },
+        "10": {
+          "Question": "If an earthquake triggers a series of smaller tremors in nearby faults due to stress redistribution, what are these subsequent events called?",
+          "Answer": "Aftershocks"
+        },
+        "11": {
+          "Question": "If you're in a building during an earthquake and the structure sways with the ground motion, what engineering principle is helping prevent collapse?",
+          "Answer": "Seismic Design or Base Isolation"
+        },
+        "12": {
+          "Question": "If P-waves arrive before S-waves at a seismic station, what property of P-waves allows this early arrival?",
+          "Answer": "They Travel Faster Through the Earth"
+        },
+        "13": {
+          "Question": "If a fault experiences horizontal displacement due to shear stress, what type of fault movement is this?",
+          "Answer": "Strike-Slip Fault"
+        },
+        "14": {
+          "Question": "If an earthquake's intensity decreases with distance from the epicenter, what law describes this attenuation?",
+          "Answer": "Inverse Square Law of Wave Propagation"
+        },
+        "15": {
+          "Question": "If earthquake early warning systems rely on detecting the initial P-waves, which characteristic of these waves makes this feasible?",
+          "Answer": "Lower Amplitude and Faster Speed"
+        },
+        "16": {
+          "Question": "If historical buildings suffer more damage during earthquakes compared to modern structures, what building aspect is often lacking?",
+          "Answer": "Seismic Reinforcement or Ductility"
+        },
+        "17": {
+          "Question": "If an area has not experienced an earthquake for a long period, despite being in a tectonically active region, what term describes this zone?",
+          "Answer": "Seismic Gap"
+        },
+        "18": {
+          "Question": "If the Mercalli Intensity Scale measures an earthquake based on observed effects, what does it assess compared to magnitude scales?",
+          "Answer": "Earthquake's Impact on Structures and People"
+        },
+        "19": {
+          "Question": "If a megathrust earthquake occurs at a subduction zone, what magnitude range can it potentially reach?",
+          "Answer": "Magnitude 8.0 or Higher"
+        },
+        "20": {
+          "Question": "If human activities like reservoir-induced seismicity cause tremors, what term describes these earthquakes?",
+          "Answer": "Induced or Anthropogenic Earthquakes"
+        }
+      },
+      "glacier": {
+        "1": {
+          "Question": "If a large mass of ice moves slowly over land, reshaping the landscape through erosion and deposition, what is this called?",
+          "Answer": "Glacier"
+        },
+        "2": {
+          "Question": "If you find U-shaped valleys and fjords in a mountainous region, which geomorphological agent likely created them?",
+          "Answer": "Glacial Activity"
+        },
+        "3": {
+          "Question": "If a glacier loses mass due to melting and sublimation exceeding accumulation, what process is occurring?",
+          "Answer": "Glacial Retreat or Ablation"
+        },
+        "4": {
+          "Question": "If continental glaciers cover large parts of Antarctica and Greenland, what term describes these extensive ice masses?",
+          "Answer": "Ice Sheets"
+        },
+        "5": {
+          "Question": "If the equilibrium line altitude rises on a glacier, what does this indicate about the glacier's health?",
+          "Answer": "It's Losing Mass and Potentially Retreating"
+        },
+        "6": {
+          "Question": "If moraines are found at the edges of a glacier, what do these accumulations consist of?",
+          "Answer": "Glacial Till or Debris"
+        },
+        "7": {
+          "Question": "If glaciers carve striations into bedrock, what do these scratches indicate about past movements?",
+          "Answer": "Direction of Glacial Movement"
+        },
+        "8": {
+          "Question": "If a glacier flows faster in its central part compared to its edges, what physical property causes this velocity profile?",
+          "Answer": "Internal Deformation and Basal Sliding"
+        },
+        "9": {
+          "Question": "If climate change leads to increased melting of alpine glaciers, what is a direct consequence for sea levels?",
+          "Answer": "Sea Level Rise"
+        },
+        "10": {
+          "Question": "If you observe ice calving from the terminus of a glacier into the ocean, what process is occurring?",
+          "Answer": "Iceberg Formation"
+        },
+        "11": {
+          "Question": "If the weight of glaciers depresses the Earth's crust, leading to isostatic adjustment when they melt, what is this rebound called?",
+          "Answer": "Post-Glacial Rebound"
+        },
+        "12": {
+          "Question": "If glaciers act as freshwater reservoirs, what is their significance for downstream ecosystems and human usage?",
+          "Answer": "Critical Water Supply Source"
+        },
+        "13": {
+          "Question": "If glacial periods alternated with interglacial periods during the Pleistocene, what cycles explain these climate changes?",
+          "Answer": "Milankovitch Cycles"
+        },
+        "14": {
+          "Question": "If drumlins and eskers are found in a landscape, what do they reveal about past geological activity?",
+          "Answer": "Evidence of Glacial Deposition"
+        },
+        "15": {
+          "Question": "If you study oxygen isotope ratios in ice cores extracted from glaciers, what kind of historical data can you obtain?",
+          "Answer": "Past Climate Conditions"
+        },
+        "16": {
+          "Question": "If a glacier's base melts due to pressure and geothermal heat, facilitating its movement, what is this process called?",
+          "Answer": "Basal Sliding"
+        },
+        "17": {
+          "Question": "If permafrost underlies a glaciated area, what is the relationship between the glacier and the permafrost layer?",
+          "Answer": "Thermal Interaction Affecting Stability"
+        },
+        "18": {
+          "Question": "If glacial meltwater forms a lake at the glacier's terminus, which can suddenly release, causing floods, what is this event called?",
+          "Answer": "Glacial Lake Outburst Flood"
+        },
+        "19": {
+          "Question": "If the presence of glaciers influences local albedo, what climate feedback mechanism is this part of?",
+          "Answer": "Positive Feedback in Climate Cooling"
+        },
+        "20": {
+          "Question": "If rock flour is carried away by glacial meltwater, giving rivers a milky appearance, what is rock flour?",
+          "Answer": "Finely Ground Rock Particles from Glacial Erosion"
+        }
+      },
+      "permafrost": {
+        "1": {
+          "Question": "If ground remains at or below 0°C for at least two consecutive years, what is this condition called?",
+          "Answer": "Permafrost"
+        },
+        "2": {
+          "Question": "If permafrost thaws due to rising temperatures, releasing trapped methane, what global issue does this exacerbate?",
+          "Answer": "Climate Change"
+        },
+        "3": {
+          "Question": "If infrastructure like buildings and roads are damaged due to ground instability in Arctic regions, what is the underlying cause?",
+          "Answer": "Permafrost Thawing"
+        },
+        "4": {
+          "Question": "If permafrost contains ancient organic material, what can scientists study from it?",
+          "Answer": "Paleoclimate Data and Microorganisms"
+        },
+        "5": {
+          "Question": "If polygonal ground patterns are observed in tundra landscapes, what ground condition causes this feature?",
+          "Answer": "Permafrost and Freeze-Thaw Cycles"
+        },
+        "6": {
+          "Question": "If taliks are unfrozen ground within permafrost areas, what do they indicate about local geothermal conditions?",
+          "Answer": "Anomalous Heat Flow or Insulation"
+        },
+        "7": {
+          "Question": "If thermokarst landscapes form due to melting ice-rich permafrost, what terrain features develop?",
+          "Answer": "Sinkholes and Irregular Surfaces"
+        },
+        "8": {
+          "Question": "If engineers use piling foundations that extend below the active layer, what problem are they mitigating?",
+          "Answer": "Permafrost Thaw-Induced Ground Movement"
+        },
+        "9": {
+          "Question": "If the active layer above permafrost varies in thickness seasonally, what factors influence its depth?",
+          "Answer": "Air Temperature and Snow Cover"
+        },
+        "10": {
+          "Question": "If ground ice content is high in permafrost areas, what risk increases when temperatures rise?",
+          "Answer": "Ground Subsidence and Erosion"
+        },
+        "11": {
+          "Question": "If permafrost degradation leads to increased sediment flow into rivers, what ecological impact might this have?",
+          "Answer": "Altered Aquatic Habitats"
+        },
+        "12": {
+          "Question": "If certain greenhouse gases are released from thawing permafrost, which gas is of particular concern?",
+          "Answer": "Methane"
+        },
+        "13": {
+          "Question": "If you find ancient animal remains like mammoths preserved in Siberian permafrost, what does this tell us about permafrost's properties?",
+          "Answer": "Excellent Preservation Conditions"
+        },
+        "14": {
+          "Question": "If models predict significant permafrost loss by the end of the century, what climatic trend is driving this change?",
+          "Answer": "Global Warming"
+        },
+        "15": {
+          "Question": "If microbial activity increases in thawing permafrost, leading to more carbon release, what feedback loop does this represent?",
+          "Answer": "Positive Feedback Loop in Climate Change"
+        },
+        "16": {
+          "Question": "If permafrost acts as a carbon sink when stable, what does it become when it thaws?",
+          "Answer": "Carbon Source"
+        },
+        "17": {
+          "Question": "If snow insulation affects the thermal state of permafrost, what paradoxical effect might increased snowfall have?",
+          "Answer": "Accelerated Permafrost Thawing"
+        },
+        "18": {
+          "Question": "If permafrost regions experience wildfires, what additional impact does this have on permafrost stability?",
+          "Answer": "Increased Thaw Due to Loss of Vegetation Insulation"
+        },
+        "19": {
+          "Question": "If ancient viruses and bacteria are released from melting permafrost, what potential risk does this pose?",
+          "Answer": "Emergence of Pathogens"
+        },
+        "20": {
+          "Question": "If permafrost covers approximately 24% of the Northern Hemisphere's landmass, which regions are most affected?",
+          "Answer": "Arctic and Subarctic Areas"
+        }
+      },
+      "monsoon": {
+        "1": {
+          "Question": "If seasonal wind patterns cause heavy rainfall in summer and dry conditions in winter in South Asia, what is this climatic phenomenon?",
+          "Answer": "Monsoon"
+        },
+        "2": {
+          "Question": "If the differential heating of land and sea drives large-scale wind shifts, what atmospheric circulation does this create?",
+          "Answer": "Monsoon Circulation"
+        },
+        "3": {
+          "Question": "If agricultural cycles in countries like India depend heavily on timely rainfall, which weather system is crucial?",
+          "Answer": "Monsoon"
+        },
+        "4": {
+          "Question": "If delayed monsoon rains lead to drought conditions, what socioeconomic impact might this have?",
+          "Answer": "Crop Failure and Food Insecurity"
+        },
+        "5": {
+          "Question": "If the East Asian monsoon affects countries like China and Japan, what two seasons does it primarily influence?",
+          "Answer": "Wet Summer and Dry Winter"
+        },
+        "6": {
+          "Question": "If monsoon variability is linked to global climate patterns, which ocean-atmosphere phenomenon can modulate it?",
+          "Answer": "El Niño-Southern Oscillation (ENSO)"
+        },
+        "7": {
+          "Question": "If monsoon winds reverse direction between seasons, what causes this shift in wind patterns?",
+          "Answer": "Temperature and Pressure Differences between Land and Sea"
+        },
+        "8": {
+          "Question": "If the African monsoon brings rainfall to the Sahel region, what impact does this have on the local ecosystem?",
+          "Answer": "Supports Vegetation Growth and Agriculture"
+        },
+        "9": {
+          "Question": "If excessive monsoon rains lead to flooding and landslides, what disaster preparedness measures are essential?",
+          "Answer": "Early Warning Systems and Infrastructure Planning"
+        },
+        "10": {
+          "Question": "If monsoon depressions form in the Bay of Bengal, what weather events might they trigger upon landfall?",
+          "Answer": "Tropical Cyclones or Heavy Rainfall Events"
+        },
+        "11": {
+          "Question": "If global warming affects sea surface temperatures, how might this impact monsoon patterns?",
+          "Answer": "Altered Intensity and Timing of Monsoons"
+        },
+        "12": {
+          "Question": "If aerosols from pollution influence cloud formation, what potential effect could this have on monsoon rainfall?",
+          "Answer": "Suppression or Enhancement of Precipitation"
+        },
+        "13": {
+          "Question": "If monsoons are critical for replenishing freshwater resources, what long-term climate trend poses a risk?",
+          "Answer": "Climate Change Leading to Monsoon Variability"
+        },
+        "14": {
+          "Question": "If deforestation affects regional climate, how might this influence monsoon strength?",
+          "Answer": "Possible Reduction in Rainfall Due to Altered Evapotranspiration"
+        },
+        "15": {
+          "Question": "If monsoon onset dates are becoming less predictable, what sector is most immediately impacted?",
+          "Answer": "Agriculture"
+        },
+        "16": {
+          "Question": "If you are studying paleoclimatology to understand past monsoon behaviors, which natural records might you examine?",
+          "Answer": "Tree Rings, Ice Cores, and Sediment Layers"
+        },
+        "17": {
+          "Question": "If urban areas experience more intense monsoon flooding than rural areas, what urban factor contributes to this?",
+          "Answer": "Impermeable Surfaces Leading to Increased Runoff"
+        },
+        "18": {
+          "Question": "If monsoon rains contribute significantly to the discharge of major rivers like the Ganges, what downstream effect does this have?",
+          "Answer": "Potential Flooding and Nutrient Distribution"
+        },
+        "19": {
+          "Question": "If intertropical convergence zone (ITCZ) shifts influence monsoon patterns, what causes the movement of the ITCZ?",
+          "Answer": "Seasonal Changes in Solar Radiation"
+        },
+        "20": {
+          "Question": "If predictive models struggle with monsoon forecasting, what atmospheric complexities contribute to this challenge?",
+          "Answer": "Interactions between Land, Ocean, and Atmospheric Dynamics"
+        }
+    }
+}
+  
