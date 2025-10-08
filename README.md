@@ -412,3 +412,18 @@ After you compute uncertainty, move to `analysis/faithfulniss.ipynb` to:
 * Merge with Reason-GED uncertainty CSV.
 * Compute correlation (Spearman/Pearson) and plot calibration curves.
   Expectation: **higher faithfulness ↔ lower uncertainty** (negative correlation).
+
+
+## Citation
+
+If you use this repository, please cite:
+
+```bibtex
+@inproceedings{
+da2025understanding,
+title={Understanding the Uncertainty of {LLM} Explanations: A Perspective Based on Reasoning Topology},
+author={Longchao Da and Xiaoou Liu and Jiaxin Dai and Lu Cheng and Yaqing Wang and Hua Wei},
+booktitle={Second Conference on Language Modeling},
+year={2025},
+url={https://openreview.net/forum?id=p4wZfBFgyI}
+}
