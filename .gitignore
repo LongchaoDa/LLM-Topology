@@ -1,1 +1,109 @@
+# ============================
+# Python Cache / Build
+# ============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+pip-wheel-metadata/
+*.manifest
+*.spec
+
+# ============================
+# Virtual Environments
+# ============================
+.venv/
+venv/
+env/
+ENV/
+*.env
+*.venv
+
+# ============================
+# IDE / Editor Files
+# ============================
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# ============================
+# Logs / Temp Files
+# ============================
+*.log
+*.tmp
+*.temp
 .DS_Store
+Thumbs.db
+
+# ============================
+# Checkpoints / Outputs
+# ============================
+*.pkl
+*.csv
+*.npy
+*.npz
+*.pt
+*.bin
+*.ckpt
+*.h5
+*.jsonl
+*.out
+*.bak
+*.sav
+*.gz
+
+# ============================
+# Notebooks / Jupyter
+# ============================
+.ipynb_checkpoints/
+*.ipynb_meta.json
+
+# ============================
+# Data and Results
+# ============================
+results/
+output/
+outputs/
+logs/
+cache/
+pre_datasets/output_data/
+graph_sim/__pycache__/
+analysis/__pycache__/
+
+# ============================
+# Config / Credentials
+# ============================
+api.json
+config.json
+*.key
+*.pem
+*.crt
+
+# ============================
+# OS / Misc
+# ============================
+Desktop.ini
+ehthumbs.db
+*.swp
+*.swo
+*.bak
+
+# ============================
+# Remove XML files
+# ============================
+*.xml
+
+# ============================
+# PyCharm, VSCode, and Misc
+# ============================
+*.code-workspace
+*.project
+*.classpath
